@@ -1,0 +1,43 @@
+Captured on: 2026-04-08
+Source command: displayplacer list
+Preferred restore ID type: serial screen IDs
+
+Active displays
+===============
+
+Display 1
+- Persistent screen id: 7FB3DE28-7938-4340-8171-5E1538B742E0
+- Contextual screen id: 2
+- Serial screen id: s858994517
+- Type: 32 inch external screen
+- Resolution: 2560x1440
+- Hertz: 144
+- Color Depth: 8
+- Scaling: on
+- Origin: (0,0) - main display
+- Rotation: 0
+- Enabled: true
+
+Display 2
+- Persistent screen id: 6378C8E0-0488-4AF1-A456-D1885668D839
+- Contextual screen id: 1
+- Serial screen id: s875574357
+- Type: 32 inch external screen
+- Resolution: 2560x1440
+- Hertz: 144
+- Color Depth: 8
+- Scaling: on
+- Origin: (2560,0)
+- Rotation: 0
+- Enabled: true
+
+Restore command
+===============
+
+displayplacer "id:s858994517 res:2560x1440 hz:144 color_depth:8 enabled:true scaling:on origin:(0,0) degree:0" "id:s875574357 res:2560x1440 hz:144 color_depth:8 enabled:true scaling:on origin:(2560,0) degree:0"
+
+Notes
+=====
+
+- Serial IDs were chosen because your two monitors are identical and their persistent IDs may swap after sleep or reconnect.
+- If needed, contextual IDs for this current setup are `2` for the main display and `1` for the second display.
